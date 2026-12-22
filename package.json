@@ -1,0 +1,28 @@
+{
+  "name": "otoolkit-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "OToolkit 官网（VuePress 2）",
+  "type": "module",
+  "packageManager": "pnpm@10.33.4",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vuepress dev docs",
+    "build": "vuepress build docs"
+  },
+  "dependencies": {
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
+    "@vuepress/plugin-search": "2.0.0-rc.144",
+    "@vuepress/theme-default": "2.0.0-rc.144",
+    "vuepress": "2.0.0-rc.33",
+    "vue": "^3.5.48"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "vue-demi"
+    ]
+  }
+}

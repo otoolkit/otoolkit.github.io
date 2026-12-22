@@ -2,17 +2,40 @@
 
 OToolkit 组织的统一入口站点，地址：<https://otoolkit.github.io/>。
 
-## 结构
+基于 [VuePress 2](https://vuepress.vuejs.org/) 构建，使用 `@vuepress/theme-default` 与本地自定义样式。
 
-- `index.html`：单页官网（工具矩阵、设计原则、命名约定、快速开始、AI 使用指南、路线图）
-- `assets/style.css`：自包含样式（不依赖外部 CDN，支持深色模式）
-- `assets/app.js`：领域筛选、关键词搜索、复制命令、移动端导航
-- `.nojekyll`：禁用 Jekyll 处理
+## 目录结构
 
-修改内容时直接编辑 `index.html` 中的工具卡片即可；筛选依赖卡片上的
-`data-cat`（os / container / db / middleware / observability）、
-`data-status`（ready / skeleton / planned）与 `data-key`（搜索关键词）。
+- `docs/`：站点源文件
+  - `README.md`：首页（自定义品牌 Landing）
+  - `toolboxes/`：工具箱矩阵（领域筛选 / 关键词搜索 / 复制安装命令）
+  - `principles/`：设计原则
+  - `conventions/`：命名与接口约定
+  - `quickstart/`：快速开始
+  - `ai-guide/`：AI 使用指南
+  - `roadmap/`：路线图
+  - `.vuepress/config.ts`：站点与主题配置
+  - `.vuepress/client.ts`：全局组件注册
+  - `.vuepress/components/`：`LandingPage.vue`、`ToolMatrix.vue`
+  - `.vuepress/data/toolboxes.js`：工具箱卡片数据（修改工具卡片改这里）
+  - `.vuepress/styles/index.css`：品牌样式与深色模式变量
+- `.github/workflows/deploy.yml`：推送到 `main` 后自动构建并发布 GitHub Pages
+
+## 本地开发
+
+```bash
+pnpm install
+pnpm dev
+```
+
+## 构建
+
+```bash
+pnpm build
+```
+
+构建产物输出到 `docs/.vuepress/dist`。
 
 ## 部署
 
-仓库通过 GitHub Pages 从 `main` 分支根目录发布。
+仓库通过 GitHub Actions 构建并发布到 GitHub Pages（Pages Source 选择 **GitHub Actions**）。
