@@ -4,13 +4,16 @@
 
 AI Agent 从本文件开始：站点导航、工具箱清单、输出契约与 AI 接入方式都在这里，不需要再抓取网页。人类入口见 https://otoolkit.github.io/ 。
 
+注意：AI 只是可选增强。OToolkit 默认是离线、无 AI 也能完整使用的人工工具箱：直接运行 `<cli>` 进入交互菜单，或用 `<cli> --help` / `doctor` / `cheat` 获取离线帮助；不需要联网、API Key 或任何模型。
+
 ## 文档
 
 - [工具箱矩阵](https://otoolkit.github.io/toolboxes/): 13 个工具箱卡片，按领域筛选、关键词搜索、复制安装命令。
 - [设计原则](https://otoolkit.github.io/principles/): 离线优先、一个能力多种入口、元数据驱动、可组合可嵌入、输出契约稳定、默认安全。
 - [命名与接口约定](https://otoolkit.github.io/conventions/): 仓库 / CLI / 环境前缀 / 领域 API 对照表，统一退出码与骨架通用命令。
 - [快速开始](https://otoolkit.github.io/quickstart/): 在线安装、源码离线安装、基本使用、作为基础库嵌入。
-- [AI 使用指南](https://otoolkit.github.io/ai-guide/): llms / ai 机器接口、Agent 接入提示、四种集成方式、各工具箱 AI 入口。
+- [离线使用指南](https://otoolkit.github.io/usage/): 无需 AI 与联网：交互菜单、--help、doctor 自检、cheat 离线速查、离线安装与脚本自动化。
+- [AI 使用指南](https://otoolkit.github.io/ai-guide/): llms / ai 机器接口、Agent 接入提示、四种集成方式、各工具箱 AI 入口（可选增强）。
 - [路线图](https://otoolkit.github.io/roadmap/): 已完成的骨架批次与后续领域深度能力规划。
 
 ## 工具箱
@@ -52,6 +55,14 @@ git clone https://github.com/otoolkit/mysql.git
 cd mysql
 ./install.sh --yes
 ```
+
+## 人工使用（无需 AI）
+
+- 交互菜单：直接运行 `<cli>`（无参数，需终端）进入分组菜单与 REPL；高危操作默认拒绝并二次确认。
+- 离线帮助：`<cli> --help`、`<cli> doctor`、`<cli> cheat list` / `<cli> cheat show TOPIC`。
+- 运行期不联网、不需要 API Key、不依赖任何模型；ShellKit、文档与速查内容随包提供。
+- 无 AI 自动化：子命令 + `--json` + 统一退出码即可用于脚本与定时任务。
+- 完整说明：https://otoolkit.github.io/usage/ 。
 
 ## AI 接入约定
 

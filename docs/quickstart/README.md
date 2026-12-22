@@ -29,6 +29,17 @@ mysqltoolbox instance use demo
 mysqltoolbox health all --json
 ```
 
+## 人工使用（无需 AI 与联网）
+
+```bash
+linuxtoolbox                    # 无参数进入交互菜单（需要终端）
+linuxtoolbox --help             # 查看全部命令
+linuxtoolbox doctor             # 环境自检
+linuxtoolbox cheat list         # 离线速查卡
+```
+
+更多人工使用方式见 [离线使用指南](/usage/)。
+
 ## 作为基础库嵌入
 
 ```bash

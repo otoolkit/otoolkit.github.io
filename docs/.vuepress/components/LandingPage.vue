@@ -5,9 +5,10 @@
         <div class="ot-hero-copy">
           <p class="ot-eyebrow">OToolkit · Offline-first Ops Toolkits</p>
           <h1>离线优先的<br><span class="ot-accent">运维工具箱家族</span></h1>
-          <p class="ot-lead">一套 ShellKit 底座，覆盖操作系统、容器与虚拟化、数据库、中间件与可观测性。每个工具箱独立发行、独立使用，也能被其他工程组合复用。</p>
+          <p class="ot-lead">一套 ShellKit 底座，覆盖操作系统、容器与虚拟化、数据库、中间件与可观测性。每个工具箱独立发行、独立使用；离线可用，不依赖 AI 或外网，也能被其他工程组合复用。</p>
           <div class="ot-hero-actions">
             <a class="ot-btn ot-btn-primary" href="/toolboxes/">浏览工具箱</a>
+            <a class="ot-btn" href="/usage/">离线使用指南</a>
             <a class="ot-btn" href="/ai-guide/">AI 使用指南</a>
             <a class="ot-btn" href="https://github.com/otoolkit" target="_blank" rel="noopener">GitHub 组织 ↗</a>
           </div>
@@ -41,7 +42,7 @@ prod-mysql           current
           <div>
             <p class="ot-eyebrow">Explore</p>
             <h2>从这里开始</h2>
-            <p class="ot-sub">按文档路径了解工具箱家族：能做什么、如何约定、怎样接入 AI 与现有工程。</p>
+            <p class="ot-sub">按文档路径了解工具箱家族：能做什么、如何约定、离线人工怎么用，以及需要时如何接入 AI 与现有工程。</p>
           </div>
         </div>
         <div class="ot-entry-grid">
@@ -57,15 +58,41 @@ prod-mysql           current
 
     <section class="ot-section ot-section-alt">
       <div class="ot-wrap">
-        <div class="ot-ai-band">
+        <div class="ot-section-head">
           <div>
-            <p class="ot-eyebrow">AI Ready</p>
-            <h2>为 AI Agent 准备的工具箱</h2>
-            <p class="ot-sub">每个工具箱自带 <code>llms</code> 离线参考与稳定输出契约；新骨架还提供 <code>ai guide|commands|recipes</code> 机器接口与 <code>--json</code> 单行输出。</p>
+            <p class="ot-eyebrow">Human-first · Offline · AI optional</p>
+            <h2>为人准备，也为 AI 准备</h2>
+            <p class="ot-sub">默认就是离线、无需 AI 的人工工具箱；接入 Agent 只是可选增强，不改变任何人工操作方式。</p>
           </div>
-          <div class="ot-ai-band-actions">
-            <code class="ot-inline-code">$ linuxtoolbox llms</code>
-            <a class="ot-btn ot-btn-primary" href="/ai-guide/">阅读 AI 使用指南</a>
+        </div>
+        <div class="ot-audience-grid">
+          <div class="ot-audience">
+            <span class="ot-audience-tag">给人用 · 默认</span>
+            <h3>离线、无 AI 也能完整使用</h3>
+            <ul>
+              <li>直接运行 <code>&lt;cli&gt;</code> 进入分组交互菜单与 REPL</li>
+              <li><code>--help</code>、<code>doctor</code>、<code>cheat</code> 速查随包离线提供</li>
+              <li>不联网、不需要 API Key、不依赖任何模型</li>
+              <li>脚本与定时任务：子命令 + <code>--json</code> + 统一退出码</li>
+            </ul>
+            <div class="ot-audience-actions">
+              <code class="ot-inline-code">$ linuxtoolbox</code>
+              <a class="ot-btn ot-btn-primary" href="/usage/">离线使用指南</a>
+            </div>
+          </div>
+          <div class="ot-audience">
+            <span class="ot-audience-tag optional">给 AI 用 · 可选</span>
+            <h3>需要时再接入 Agent</h3>
+            <ul>
+              <li><code>llms</code> 离线参考与 <code>ai guide|commands|recipes</code> 机器接口</li>
+              <li><code>--json</code> 单行输出与稳定退出码</li>
+              <li>只读优先，变更操作显式 <code>--apply</code> / <code>--yes</code></li>
+              <li>站点总览 <a href="/llms.txt">llms.txt</a> 与 <a href="/ai-guide/">AI 使用指南</a></li>
+            </ul>
+            <div class="ot-audience-actions">
+              <code class="ot-inline-code">$ linuxtoolbox llms</code>
+              <a class="ot-btn" href="/ai-guide/">AI 使用指南</a>
+            </div>
           </div>
         </div>
       </div>
@@ -81,10 +108,10 @@ const planned = toolboxes.filter((t) => t.status === 'planned').length
 
 const entries = [
   { icon: '▦', title: '工具矩阵', href: '/toolboxes/', desc: '13 个工具箱卡片：按领域筛选、关键词搜索、一键复制安装命令。' },
+  { icon: '⌨', title: '离线使用指南', href: '/usage/', desc: '无需 AI 与联网：交互菜单、--help、doctor、cheat 速查、离线安装与脚本自动化。' },
+  { icon: '⚡', title: '快速开始', href: '/quickstart/', desc: '在线安装、离线源码安装、基本使用与作为基础库嵌入。' },
   { icon: '⌁', title: '设计原则', href: '/principles/', desc: '离线优先、一个能力多种入口、元数据驱动、输出契约稳定与默认安全。' },
   { icon: '⌘', title: '命名与接口约定', href: '/conventions/', desc: '仓库 / CLI / 环境前缀 / 领域 API 对照，统一退出码与骨架通用命令。' },
-  { icon: '⚡', title: '快速开始', href: '/quickstart/', desc: '在线安装、离线源码安装、基本使用与作为基础库嵌入。' },
-  { icon: '◈', title: 'AI 使用指南', href: '/ai-guide/', desc: 'llms / ai / llms.txt 入口、Agent 接入提示与四种集成方式。' },
-  { icon: '➜', title: '路线图', href: '/roadmap/', desc: '已完成的骨架批次、统一官网文档与后续领域深度能力规划。' },
+  { icon: '◈', title: 'AI 使用指南（可选）', href: '/ai-guide/', desc: '可选增强：llms / ai 机器接口、Agent 接入提示与集成方式；不接入不影响任何功能。' },
 ]
 </script>

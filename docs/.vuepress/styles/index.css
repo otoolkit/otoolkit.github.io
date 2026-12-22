@@ -354,6 +354,69 @@
   white-space: nowrap;
 }
 
+/* ---------- Human / AI audience cards ---------- */
+.ot-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.ot-audience {
+  display: flex;
+  flex-direction: column;
+  background: var(--ot-card);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: var(--ot-radius);
+  padding: 22px;
+  box-shadow: var(--ot-shadow);
+}
+.ot-audience-tag {
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--vp-c-brand);
+  background: var(--vp-c-brand-soft);
+  border-radius: 999px;
+  padding: 3px 10px;
+  margin-bottom: 12px;
+}
+.ot-audience-tag.optional {
+  color: var(--vp-c-text-mute);
+  background: var(--vp-c-bg-alt);
+}
+.vp-doc .ot-audience h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  border: 0;
+}
+.vp-doc .ot-audience ul {
+  margin: 0 0 18px;
+  padding-left: 1.15em;
+  color: var(--vp-c-text-mute);
+  font-size: 13.5px;
+  line-height: 1.8;
+}
+.vp-doc .ot-audience li {
+  margin: 0;
+}
+.ot-audience code {
+  font-size: 12px;
+  background: var(--vp-c-bg-alt);
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+.ot-audience-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+}
+.ot-audience-actions .ot-inline-code {
+  flex: 1 1 180px;
+  width: auto;
+}
+
 /* ---------- Docs pages ---------- */
 .vp-doc .ot-lead {
   margin: 0 0 26px;
@@ -725,6 +788,7 @@
   .ot-entry-grid,
   .ot-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ot-ai-band { grid-template-columns: 1fr; }
+  .ot-audience-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
   .ot-wrap { padding: 0 16px; }

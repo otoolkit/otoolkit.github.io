@@ -12,7 +12,8 @@ OToolkit 组织的统一入口站点，地址：<https://otoolkit.github.io/>。
   - `principles/`：设计原则
   - `conventions/`：命名与接口约定
   - `quickstart/`：快速开始
-  - `ai-guide/`：AI 使用指南
+  - `usage/`：离线使用指南（人工交互菜单、帮助、离线速查、无 AI 自动化）
+  - `ai-guide/`：AI 使用指南（可选增强）
   - `roadmap/`：路线图
   - `.vuepress/config.ts`：站点与主题配置
   - `.vuepress/client.ts`：全局组件注册
