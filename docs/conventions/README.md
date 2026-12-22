@@ -18,6 +18,7 @@ title: 命名与接口约定
 | Nginx / OpenResty | `otoolkit/nginx` | `nginxtoolbox` | `NGTB_` | `nginx_*` |
 | Prometheus | `otoolkit/prometheus` | `prometheustoolbox` | `PRTB_` | `prometheus_*` |
 | Grafana | `otoolkit/grafana` | `grafanatoolbox` | `GFTB_` | `grafana_*` |
+| etcd | `otoolkit/etcd` | `etcdtoolbox` | `ETTB_` | `etcd_*` |
 
 ## 统一退出码
 

@@ -13,6 +13,7 @@ title: AI 使用指南
 ```bash
 linuxtoolbox llms
 curl -fsSL https://otoolkit.github.io/linux/llms.txt
+curl -fsSL https://otoolkit.github.io/llms.txt   # 官网总览
 ```
 
 ### 2. 拉取机器可读清单
@@ -31,7 +32,7 @@ mysqltoolbox health all --json
 ```
 
 ::: tip 命令覆盖范围
-`llms` 与 `cheat` 所有工具箱都提供；`ai guide|commands|recipes` 目前由 LinuxToolbox 与骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana）提供，K8s / VM / Img 使用 `llms` + `cheat`。
+`llms` 与 `cheat` 所有工具箱都提供；`ai guide|commands|recipes` 目前由 LinuxToolbox 与骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd）提供，K8s / VM / Img 使用 `llms` + `cheat`。
 :::
 
 ## 给 Agent 的接入提示
@@ -67,7 +68,7 @@ mysqltoolbox health all --json
   </div>
   <div class="ot-card-item">
     <h4>在线机器入口</h4>
-    <p>已发布文档站的仓库可直接拉取 <code>https://otoolkit.github.io/&lt;repo&gt;/llms.txt</code>（linux / k8s / vm / img）；骨架仓库使用 <code>&lt;cli&gt; llms</code> 或仓库内 <code>docs/llms.txt</code>。</p>
+    <p>站点总览拉取 <code>https://otoolkit.github.io/llms.txt</code>；已发布文档站的仓库拉取 <code>https://otoolkit.github.io/&lt;repo&gt;/llms.txt</code>（linux / k8s / vm / img）；骨架仓库使用 <code>&lt;cli&gt; llms</code> 或仓库内 <code>docs/llms.txt</code>。</p>
   </div>
 </div>
 
@@ -79,4 +80,4 @@ mysqltoolbox health all --json
 | K8sToolbox | `k8stoolbox llms` | [k8s/llms.txt](https://otoolkit.github.io/k8s/llms.txt) | `llms` + `cheat` |
 | vmToolbox | `vmtoolbox llms` | [vm/llms.txt](https://otoolkit.github.io/vm/llms.txt) | `llms` + `cheat` |
 | imgToolbox | `imgtoolbox llms` | [img/llms.txt](https://otoolkit.github.io/img/llms.txt) | `llms` + `cheat` |
-| MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana | `<cli> llms` | 仓库内 `docs/llms.txt` | `ai guide\|commands\|recipes` |
+| MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd | `<cli> llms` | 仓库内 `docs/llms.txt` | `ai guide\|commands\|recipes` |

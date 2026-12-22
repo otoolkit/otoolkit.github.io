@@ -19,6 +19,7 @@ OToolkit 组织的统一入口站点，地址：<https://otoolkit.github.io/>。
   - `.vuepress/components/`：`LandingPage.vue`、`ToolMatrix.vue`
   - `.vuepress/data/toolboxes.js`：工具箱卡片数据（修改工具卡片改这里）
   - `.vuepress/styles/index.css`：品牌样式与深色模式变量
+  - `.vuepress/public/llms.txt`：站点级 AI 参考（构建后位于 `/llms.txt`）
 - `.github/workflows/deploy.yml`：推送到 `main` 后自动构建并发布 GitHub Pages
 
 ## 本地开发

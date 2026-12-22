@@ -6,9 +6,10 @@ import { searchPlugin } from '@vuepress/plugin-search'
 export default defineUserConfig({
   lang: 'zh-CN',
   title: 'OToolkit',
-  description: 'OToolkit 是一组离线可用、可交互、可扩展、可嵌入的运维工具箱：Linux、Kubernetes、虚拟机、镜像、MySQL、Redis、Nginx、PostgreSQL、Prometheus、Grafana 等。',
+  description: 'OToolkit 是一组离线可用、可交互、可扩展、可嵌入的运维工具箱：Linux、Kubernetes、虚拟机、镜像、MySQL、Redis、Nginx、PostgreSQL、Prometheus、Grafana、etcd 等。',
   head: [
     ['link', { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }],
+    ['link', { rel: 'alternate', type: 'text/plain', href: '/llms.txt', title: 'llms.txt' }],
     ['meta', { name: 'theme-color', content: '#0d7a5f' }],
   ],
   bundler: viteBundler(),
@@ -54,7 +55,7 @@ export default defineUserConfig({
     ],
     footer: {
       message: '离线可用、可交互、可扩展的运维工具箱家族',
-      copyright: '© OToolkit · <a href="https://github.com/otoolkit" target="_blank" rel="noopener">GitHub 组织</a> · <a href="https://github.com/otoolkit/otoolkit.github.io" target="_blank" rel="noopener">官网源码</a> · <a href="https://github.com/yi-nology/shellkit" target="_blank" rel="noopener">ShellKit</a>',
+      copyright: '© OToolkit · <a href="https://github.com/otoolkit" target="_blank" rel="noopener">GitHub 组织</a> · <a href="https://github.com/otoolkit/otoolkit.github.io" target="_blank" rel="noopener">官网源码</a> · <a href="https://github.com/yi-nology/shellkit" target="_blank" rel="noopener">ShellKit</a> · <a href="/llms.txt">llms.txt</a>',
     },
     themePlugins: {
       git: false,
