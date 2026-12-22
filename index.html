@@ -19,6 +19,7 @@
         <a href="#principles">设计原则</a>
         <a href="#conventions">命名约定</a>
         <a href="#install">快速开始</a>
+        <a href="#ai-guide">AI 指南</a>
         <a href="#roadmap">路线图</a>
         <a class="nav-ext" href="https://github.com/otoolkit" target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
@@ -370,7 +371,98 @@ mysql_conf MYTB_LOG_DIR "$HOME/.local/share/mysqltoolbox/logs"</code></pre>
       </div>
     </section>
 
-    <section id="roadmap" class="section">
+
+    <section id="ai-guide" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">AI Integration</p>
+            <h2>AI 使用指南</h2>
+            <p class="sub">每个工具箱都自带离线 AI 参考与稳定的输出契约，Agent 不用抓网页、不用猜退出码；新骨架还提供机器可读的命令与配方清单。</p>
+          </div>
+        </div>
+
+        <div class="ai-steps">
+          <div class="code-card">
+            <div class="code-head">
+              <span class="title"><span class="ai-step-no">1</span>读取离线参考</span>
+              <button class="copy-btn" data-copy="linuxtoolbox llms&#10;curl -fsSL https://otoolkit.github.io/linux/llms.txt">复制</button>
+            </div>
+            <pre><code>linuxtoolbox llms
+curl -fsSL https://otoolkit.github.io/linux/llms.txt</code></pre>
+          </div>
+          <div class="code-card">
+            <div class="code-head">
+              <span class="title"><span class="ai-step-no">2</span>拉取机器可读清单</span>
+              <button class="copy-btn" data-copy="mysqltoolbox ai guide&#10;mysqltoolbox ai commands&#10;mysqltoolbox ai recipes">复制</button>
+            </div>
+            <pre><code>mysqltoolbox ai guide     # 输出契约 / 退出码 / 安全边界
+mysqltoolbox ai commands  # TSV: name group risk requires usage desc
+mysqltoolbox ai recipes   # TSV: task command note</code></pre>
+          </div>
+          <div class="code-card">
+            <div class="code-head">
+              <span class="title"><span class="ai-step-no">3</span>只读命令先验证</span>
+              <button class="copy-btn" data-copy="linuxtoolbox health all --json&#10;mysqltoolbox health all --json">复制</button>
+            </div>
+            <pre><code>linuxtoolbox health all --json
+mysqltoolbox health all --json</code></pre>
+          </div>
+        </div>
+        <p class="note"><code>llms</code> 与 <code>cheat</code> 所有工具箱都提供；<code>ai guide|commands|recipes</code> 目前由 LinuxToolbox 与骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana）提供，K8s / VM / Img 使用 <code>llms</code> + <code>cheat</code>。</p>
+
+        <div class="ai-integrate">
+          <div class="code-card">
+            <div class="code-head">
+              <span>给 Agent 的接入提示（可粘贴到 AGENTS.md / 系统提示）</span>
+              <button class="copy-btn" data-copy="你正在操作安装了 OToolkit 运维工具箱的主机（以 linuxtoolbox 为例）。&#10;开始前先运行 linuxtoolbox llms 获取离线参考；需要结构化清单时运行 linuxtoolbox ai commands / ai recipes。&#10;约定：&#10;- stdout 只输出数据，日志与进度走 stderr；--json 输出单行合法 JSON。&#10;- 退出码：0 成功 / 1 一般错误（巡检含 FAIL）/ 2 用法错 / 3 前置不满足 / 4 网络失败 / 5 校验失败。&#10;- 只读优先；变更类命令必须显式 --apply/--yes，并先征得确认。&#10;- 凭证不进入命令行参数、日志与报告。">复制</button>
+            </div>
+            <pre><code>你正在操作安装了 OToolkit 运维工具箱的主机（以 linuxtoolbox 为例）。
+开始前先运行 linuxtoolbox llms 获取离线参考；
+需要结构化清单时运行 linuxtoolbox ai commands / ai recipes。
+约定：
+- stdout 只输出数据，日志与进度走 stderr；--json 输出单行合法 JSON。
+- 退出码：0 成功 / 1 一般错误（巡检含 FAIL）/ 2 用法错 /
+  3 前置不满足 / 4 网络失败 / 5 校验失败。
+- 只读优先；变更类命令必须显式 --apply/--yes，并先征得确认。
+- 凭证不进入命令行参数、日志与报告。</code></pre>
+          </div>
+          <div class="ai-list">
+            <div class="ai-item">
+              <h4>提示词 / AGENTS.md 接入</h4>
+              <p>把 <code>llms</code> 输出或左侧接入提示放进上下文，Agent 首轮先读命令清单与输出契约，再组合 <code>ai recipes</code> 执行。</p>
+            </div>
+            <div class="ai-item">
+              <h4>嵌入为脚本基础库</h4>
+              <p><code>mysqltoolbox embed to &lt;工程目录&gt;</code> 落盘后 <code>source vendor/mysqltoolbox/lib/bootstrap.sh</code> 即可调用 <code>mysql_*</code>；跨工具箱用 <code>use_toolbox</code> 借用同族能力。</p>
+            </div>
+            <div class="ai-item">
+              <h4>扩展自定义命令</h4>
+              <p>先运行 <code>mysqltoolbox extend new &lt;name&gt;</code> 生成骨架；把 <code>.sh</code> 放进扩展目录后，新命令自动进入帮助、补全、菜单与 <code>ai commands</code>。</p>
+            </div>
+            <div class="ai-item">
+              <h4>在线机器入口</h4>
+              <p>已发布文档站的仓库可直接拉取 <code>https://otoolkit.github.io/&lt;repo&gt;/llms.txt</code>（linux / k8s / vm / img）；骨架仓库使用 <code>&lt;cli&gt; llms</code> 或仓库内 <code>docs/llms.txt</code>。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap ai-table">
+          <table class="conv compact">
+            <thead><tr><th>工具箱</th><th>离线参考</th><th>在线 llms.txt</th><th>机器接口</th></tr></thead>
+            <tbody>
+              <tr><td>LinuxToolbox</td><td><code>linuxtoolbox llms</code></td><td><a href="https://otoolkit.github.io/linux/llms.txt" target="_blank" rel="noopener">linux/llms.txt</a></td><td><code>ai guide|commands|recipes</code></td></tr>
+              <tr><td>K8sToolbox</td><td><code>k8stoolbox llms</code></td><td><a href="https://otoolkit.github.io/k8s/llms.txt" target="_blank" rel="noopener">k8s/llms.txt</a></td><td><code>llms</code> + <code>cheat</code></td></tr>
+              <tr><td>vmToolbox</td><td><code>vmtoolbox llms</code></td><td><a href="https://otoolkit.github.io/vm/llms.txt" target="_blank" rel="noopener">vm/llms.txt</a></td><td><code>llms</code> + <code>cheat</code></td></tr>
+              <tr><td>imgToolbox</td><td><code>imgtoolbox llms</code></td><td><a href="https://otoolkit.github.io/img/llms.txt" target="_blank" rel="noopener">img/llms.txt</a></td><td><code>llms</code> + <code>cheat</code></td></tr>
+              <tr><td>MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana</td><td><code>&lt;cli&gt; llms</code></td><td>仓库内 <code>docs/llms.txt</code></td><td><code>ai guide|commands|recipes</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section section-alt">
       <div class="wrap">
         <div class="section-head">
           <div>

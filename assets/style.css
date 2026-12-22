@@ -160,6 +160,21 @@ table.conv.compact th, table.conv.compact td { padding: 7px 10px; white-space: n
 .code-card pre { margin: 0; padding: 16px; background: var(--code-bg); color: var(--code-ink); font-size: 12.5px; overflow-x: auto; line-height: 1.75; }
 .note { margin: 16px 2px 0; color: var(--muted); font-size: 12.5px; }
 
+/* ai guide */
+.ai-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.ai-steps .code-card { display: flex; flex-direction: column; }
+.ai-steps .code-card pre { flex: 1; }
+.ai-step-no { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 11px; font-weight: 700; flex: none; }
+.code-head .title { display: inline-flex; align-items: center; gap: 8px; }
+.ai-integrate { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; margin-top: 18px; align-items: start; }
+.ai-list { display: grid; gap: 12px; }
+.ai-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 15px 18px; box-shadow: var(--shadow); }
+.ai-item h4 { margin: 0 0 5px; font-size: 15px; }
+.ai-item p { margin: 0; color: var(--muted); font-size: 13px; }
+.ai-item code { font-size: 12px; background: var(--bg-alt); padding: 1px 5px; border-radius: 5px; }
+.ai-table { margin-top: 18px; }
+.ai-table td a { word-break: break-all; }
+
 /* roadmap */
 .timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 22px; }
 .timeline li { display: flex; gap: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 15px 16px; }
@@ -185,6 +200,7 @@ table.conv.compact th, table.conv.compact td { padding: 7px 10px; white-space: n
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .code-grid { grid-template-columns: 1fr; }
+  .ai-steps, .ai-integrate { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
   .wrap { padding: 0 16px; }
