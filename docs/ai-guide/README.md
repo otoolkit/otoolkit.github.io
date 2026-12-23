@@ -4,7 +4,7 @@ title: AI 使用指南
 
 # AI 使用指南
 
-<p class="ot-lead">每个工具箱都自带离线 AI 参考与稳定的输出契约，Agent 不用抓网页、不用猜退出码；新骨架还提供机器可读的命令与配方清单。</p>
+<p class="ot-lead">每个工具箱都自带离线 AI 参考与稳定的输出契约，Agent 不用抓网页、不用猜退出码；LinuxToolbox 与领域/骨架工具箱还提供机器可读的命令与配方清单。</p>
 
 ::: tip AI 只是可选增强
 OToolkit 默认是离线、无 AI 也能完整使用的人工工具箱：交互菜单、`--help`、`doctor`、`cheat` 速查与文档随包提供。本页只介绍可选的 Agent 接入；纯人工使用见 [离线使用指南](/usage/)。
@@ -72,7 +72,7 @@ mysqltoolbox health all --json
   </div>
   <div class="ot-card-item">
     <h4>在线机器入口</h4>
-    <p>站点总览拉取 <code>https://otoolkit.github.io/llms.txt</code>；已发布文档站的仓库拉取 <code>https://otoolkit.github.io/&lt;repo&gt;/llms.txt</code>（linux / k8s / vm / img）；骨架仓库使用 <code>&lt;cli&gt; llms</code> 或仓库内 <code>docs/llms.txt</code>。</p>
+    <p>站点总览拉取 <code>https://otoolkit.github.io/llms.txt</code>；已发布文档站的仓库拉取 <code>https://otoolkit.github.io/&lt;repo&gt;/llms.txt</code>（linux / k8s / vm / img）；其他仓库使用 <code>&lt;cli&gt; llms</code> 或仓库内 <code>docs/llms.txt</code>。</p>
   </div>
 </div>
 

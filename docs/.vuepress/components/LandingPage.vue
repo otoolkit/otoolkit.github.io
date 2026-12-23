@@ -111,7 +111,7 @@ const entries = [
   { icon: '⌨', title: '离线使用指南', href: '/usage/', desc: '无需 AI 与联网：交互菜单、--help、doctor、cheat 速查、离线安装与脚本自动化。' },
   { icon: '⚡', title: '快速开始', href: '/quickstart/', desc: '在线安装、离线源码安装、基本使用与作为基础库嵌入。' },
   { icon: '⌁', title: '设计原则', href: '/principles/', desc: '离线优先、一个能力多种入口、元数据驱动、输出契约稳定与默认安全。' },
-  { icon: '⌘', title: '命名与接口约定', href: '/conventions/', desc: '仓库 / CLI / 环境前缀 / 领域 API 对照，统一退出码与骨架通用命令。' },
+  { icon: '⌘', title: '命名与接口约定', href: '/conventions/', desc: '仓库 / CLI / 环境前缀 / 领域 API 对照，统一退出码与通用命令。' },
   { icon: '◈', title: 'AI 使用指南（可选）', href: '/ai-guide/', desc: '可选增强：llms / ai 机器接口、Agent 接入提示与集成方式；不接入不影响任何功能。' },
 ]
 </script>

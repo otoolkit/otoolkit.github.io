@@ -31,9 +31,9 @@ title: 命名与接口约定
 | `4` | 网络或连接失败 |
 | `5` | 校验失败 |
 
-## 骨架工具箱通用命令
+## 工具箱通用命令
 
-新版骨架工具箱共享同一组基础命令：
+基于同一骨架的工具箱共享同一组基础命令：
 
 <div class="ot-chips-static">
   <code>version</code><code>doctor</code><code>llms</code><code>ai</code><code>cheat</code>

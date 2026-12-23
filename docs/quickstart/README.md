@@ -20,7 +20,7 @@ cd mysql
 ./install.sh --yes
 ```
 
-## 基本使用（以骨架工具箱为例）
+## 基本使用（以 MySQLToolbox 为例）
 
 ```bash
 mysqltoolbox doctor

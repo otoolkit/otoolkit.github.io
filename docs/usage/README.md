@@ -18,7 +18,7 @@ title: 离线使用指南
 
 ```bash
 linuxtoolbox            # 无参数 → 交互菜单（需要终端）
-mysqltoolbox            # 骨架工具箱同样支持交互菜单
+mysqltoolbox            # 其他工具箱同样支持交互菜单
 ```
 
 菜单按分组展示命令、显示风险级别与依赖检查；高危动作默认拒绝并需要二次确认。交互菜单里的「命令行模式」是一个真正的 REPL：逐条输入命令、`help` 查看列表、`quit` 退出。
@@ -55,7 +55,7 @@ linuxtoolbox service status nginx
 linuxtoolbox logs file /var/log/messages -n 200
 ```
 
-以骨架工具箱 MySQLToolbox 为例：
+以 MySQLToolbox 为例：
 
 ```bash
 mysqltoolbox --help

@@ -10,11 +10,11 @@ AI Agent 从本文件开始：站点导航、工具箱清单、输出契约与 A
 
 - [工具箱矩阵](https://otoolkit.github.io/toolboxes/): 13 个工具箱卡片，按领域筛选、关键词搜索、复制安装命令。
 - [设计原则](https://otoolkit.github.io/principles/): 离线优先、一个能力多种入口、元数据驱动、可组合可嵌入、输出契约稳定、默认安全。
-- [命名与接口约定](https://otoolkit.github.io/conventions/): 仓库 / CLI / 环境前缀 / 领域 API 对照表，统一退出码与骨架通用命令。
+- [命名与接口约定](https://otoolkit.github.io/conventions/): 仓库 / CLI / 环境前缀 / 领域 API 对照表，统一退出码与工具箱通用命令。
 - [快速开始](https://otoolkit.github.io/quickstart/): 在线安装、源码离线安装、基本使用、作为基础库嵌入。
 - [离线使用指南](https://otoolkit.github.io/usage/): 无需 AI 与联网：交互菜单、--help、doctor 自检、cheat 离线速查、离线安装与脚本自动化。
 - [AI 使用指南](https://otoolkit.github.io/ai-guide/): llms / ai 机器接口、Agent 接入提示、四种集成方式、各工具箱 AI 入口（可选增强）。
-- [路线图](https://otoolkit.github.io/roadmap/): 已完成的骨架批次与后续领域深度能力规划。
+- [路线图](https://otoolkit.github.io/roadmap/): 已完成的骨架批次、官网文档与领域深度能力进展。
 
 ## 工具箱
 
@@ -67,7 +67,7 @@ cd mysql
 ## AI 接入约定
 
 - 每个工具箱都自带离线 AI 参考：`<cli> llms`（打印随包的 `docs/llms.txt`）与 `<cli> cheat`。
-- LinuxToolbox 与骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd）提供机器接口：
+- LinuxToolbox 与领域/骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd）提供机器接口：
   - `<cli> ai guide`：输出契约、退出码、安全边界
   - `<cli> ai commands`：TSV 命令清单，列为 `name group risk requires usage desc`
   - `<cli> ai recipes`：TSV 任务配方，列为 `task command note`
