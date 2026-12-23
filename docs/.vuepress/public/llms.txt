@@ -25,15 +25,15 @@ AI Agent 从本文件开始：站点导航、工具箱清单、输出契约与 A
 - [vmToolbox](https://otoolkit.github.io/vm/): `vmtoolbox` v0.3.1（`otoolkit/vm`，前缀 `VTB_`，API `vm_*`）— 虚拟机运维工具箱：多后端自动探测、生命周期管理、健康巡检、快照与备份、网络诊断、日志与清理。在线 AI 参考：https://otoolkit.github.io/vm/llms.txt 。
 - [imgToolbox](https://otoolkit.github.io/img/): `imgtoolbox` v0.1.3（`otoolkit/img`，前缀 `ITB_`，API `img_*`）— 容器镜像管理工具箱：Docker / Podman / ctr 镜像改名、导入导出、批量改名/推送/打标、仓库登录/换源与清理。在线 AI 参考：https://otoolkit.github.io/img/llms.txt 。
 
-### 骨架已就绪（v0.1.0）
+### 领域工具箱（骨架 / 领域扩展）
 
-- [MySQLToolbox](https://github.com/otoolkit/mysql): `mysqltoolbox`（前缀 `MYTB_`，API `mysql_*`）— MySQL / MariaDB / Percona 运维工具箱：实例配置、连接探测、健康巡检、离线 AI 与扩展接口；深度诊断与备份恢复按路线推进。
-- [RedisToolbox](https://github.com/otoolkit/redis): `redistoolbox`（前缀 `RDTB_`，API `redis_*`）— Redis / Valkey / Sentinel / Cluster 运维工具箱：实例配置、连接探测、健康巡检与 AI 接口；内存、持久化、集群诊断按路线推进。
-- [PgSQLToolbox](https://github.com/otoolkit/pgsql): `pgsqltoolbox`（前缀 `PGTB_`，API `pgsql_*`）— PostgreSQL 运维工具箱：实例配置、连接探测、健康巡检；锁与长事务、复制槽位、WAL、vacuum/bloat 与备份恢复按路线推进。
-- [NginxToolbox](https://github.com/otoolkit/nginx): `nginxtoolbox`（前缀 `NGTB_`，API `nginx_*`）— Nginx / OpenResty 运维工具箱：实例配置、配置校验与探测、健康巡检；vhost / upstream / 证书 / 配置回滚与审计按路线推进。
-- [PrometheusToolbox](https://github.com/otoolkit/prometheus): `prometheustoolbox`（前缀 `PRTB_`，API `prometheus_*`）— Prometheus 监控运维工具箱：实例配置、/-/healthy 探测、健康巡检；targets、rules、TSDB、告警与快照按路线推进。
-- [GrafanaToolbox](https://github.com/otoolkit/grafana): `grafanatoolbox`（前缀 `GFTB_`，API `grafana_*`）— Grafana 可观测面板运维工具箱：实例配置、/api/health 探测、健康巡检；数据源、面板、组织权限与告警审计按路线推进。
-- [etcdToolbox](https://github.com/otoolkit/etcd): `etcdtoolbox`（前缀 `ETTB_`，API `etcd_*`）— etcd 运维工具箱：连接 profile 与统一连接参数、端点健康/状态、成员与 DB 大小查询、快照 save/status/verify/restore 原语；支持 `ai guide|commands|recipes`。
+- [MySQLToolbox](https://github.com/otoolkit/mysql): `mysqltoolbox` v0.2.0（前缀 `MYTB_`，API `mysql_*`）— MySQL / MariaDB / Percona 运维工具箱：实例配置与健康巡检、只读诊断（状态/变量/库表/结构/索引/线程/复制/GTID/binlog/慢日志/锁/事务/死锁/InnoDB/大表/碎片）、mysqldump 逻辑备份与 xtrabackup/mariabackup 物理热备、恢复演练与执行、账号权限及参数/kill 保护。
+- [RedisToolbox](https://github.com/otoolkit/redis): `redistoolbox` v0.3.0（前缀 `RDTB_`，API `redis_*`）— Redis / Valkey / Sentinel / Cluster 运维工具箱：实例配置、只读查询（info/memory/keyspace/replication/slowlog/persistence/clients/latency）、拓扑与配置审计（sentinel/cluster/config/audit/acl）、安全采样（scan/bigkeys/ttl/prefix）、RDB 备份校验与恢复演练。
+- [PgSQLToolbox](https://github.com/otoolkit/pgsql): `pgsqltoolbox` v0.1.0（前缀 `PGTB_`，API `pgsql_*`）— PostgreSQL 运维工具箱：实例配置、连接探测、健康巡检；锁与长事务、复制槽位、WAL、vacuum/bloat 与备份恢复按路线推进。
+- [NginxToolbox](https://github.com/otoolkit/nginx): `nginxtoolbox` v0.1.0（前缀 `NGTB_`，API `nginx_*`）— Nginx / OpenResty 运维工具箱：实例配置、配置校验与探测、健康巡检；vhost / upstream / 证书 / 配置回滚与审计按路线推进。
+- [PrometheusToolbox](https://github.com/otoolkit/prometheus): `prometheustoolbox` v0.1.0（前缀 `PRTB_`，API `prometheus_*`）— Prometheus 监控运维工具箱：实例配置、/-/healthy 探测、健康巡检；targets、rules、TSDB、告警与快照按路线推进。
+- [GrafanaToolbox](https://github.com/otoolkit/grafana): `grafanatoolbox` v0.1.0（前缀 `GFTB_`，API `grafana_*`）— Grafana 可观测面板运维工具箱：实例配置、/api/health 探测、健康巡检；数据源、面板、组织权限与告警审计按路线推进。
+- [etcdToolbox](https://github.com/otoolkit/etcd): `etcdtoolbox` v0.2.0（前缀 `ETTB_`，API `etcd_*`）— etcd 工具箱：连接 profile 与统一连接参数、端点健康/状态、告警与 leader/raft、成员 list/add/remove、DB 大小、快照 save/status/verify/restore、defrag/compact/alarm-disarm 维护操作；支持 `ai guide|commands|recipes`。
 
 ### 规划中（第三批）
 

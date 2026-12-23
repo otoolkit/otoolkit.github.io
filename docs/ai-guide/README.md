@@ -36,7 +36,7 @@ mysqltoolbox health all --json
 ```
 
 ::: tip 命令覆盖范围
-`llms` 与 `cheat` 所有工具箱都提供；`ai guide|commands|recipes` 目前由 LinuxToolbox 与骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd）提供，K8s / VM / Img 使用 `llms` + `cheat`。
+`llms` 与 `cheat` 所有工具箱都提供；`ai guide|commands|recipes` 目前由 LinuxToolbox 与领域/骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd）提供，K8s / VM / Img 使用 `llms` + `cheat`。
 :::
 
 ## 给 Agent 的接入提示
