@@ -94,4 +94,5 @@ cd mysql
 
 - [GitHub 组织](https://github.com/otoolkit): 所有工具箱仓库。
 - [官网源码](https://github.com/otoolkit/otoolkit.github.io): 本站 VuePress 2 源码。
+- [OToolkit Deps](https://github.com/otoolkit/deps): 离线第三方依赖仓库（Linux amd64/arm64；jq/curl/mysql/redis/psql/kubectl/etcdctl/promtool/helm/nginx 等组件的可校验离线依赖包，不依赖 AI）。
 - [ShellKit](https://github.com/yi-nology/shellkit): 工具箱家族共享的 Shell 基础库。

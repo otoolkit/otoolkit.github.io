@@ -85,6 +85,7 @@ cd mysql
 - 工具箱运行期不联网安装依赖；ShellKit、文档与速查内容随包提供
 - 缺少系统工具（如 `mysqldump`、`kubectl`、`virsh`）时，`doctor` 与相关命令会明确提示，返回码 `3`
 - 安装脚本、版本号与详细说明以各仓库 `README` 为准
+- 离线第三方客户端依赖包（jq、mysql、redis-cli、psql、kubectl、etcdctl、promtool 等）见 [OToolkit Deps](https://github.com/otoolkit/deps)，支持 Linux amd64/arm64，消费预构建包不需要联网或 AI
 
 ## 无 AI 的脚本与定时任务
 
