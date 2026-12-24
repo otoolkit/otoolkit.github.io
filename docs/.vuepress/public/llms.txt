@@ -34,8 +34,8 @@ AI Agent 从本文件开始：站点导航、工具箱清单、输出契约与 A
 - [PrometheusToolbox](https://github.com/otoolkit/prometheus): `prometheustoolbox` v0.3.0（前缀 `PRTB_`，API `prometheus_*`）— Prometheus 运维工具箱：实例配置、HTTP API 只读诊断（targets/rules/alerts/tsdb/flags/config/labels）、Bearer 凭证安全请求与脱敏、promtool 配置/规则校验、TSDB 快照保护与告警规则审计。
 - [GrafanaToolbox](https://github.com/otoolkit/grafana): `grafanatoolbox` v0.3.0（前缀 `GFTB_`，API `grafana_*`）— Grafana 运维工具箱：实例配置、HTTP API 只读诊断（datasources/dashboards/rules/orgs/users/folders）、Bearer Token 安全请求、数据源健康检查、仪表盘导出与组织角色权限审计。
 - [etcdToolbox](https://github.com/otoolkit/etcd): `etcdtoolbox` v0.2.0（前缀 `ETTB_`，API `etcd_*`）— etcd 工具箱：连接 profile 与统一连接参数、端点健康/状态、告警与 leader/raft、成员 list/add/remove、DB 大小、快照 save/status/verify/restore、defrag/compact/alarm-disarm 维护操作；支持 `ai guide|commands|recipes`。
-- [MongoDBToolbox](https://github.com/otoolkit/mongodb): `mongodbtoolbox` v0.3.0（前缀 `MGTB_`，API `mongodb_*`）— MongoDB 运维工具箱：只读深度诊断（status/databases/collections/storage/slowops/replication/sync/shards/oplog/cache/slowqueries）、存储与索引占用、副本同步详情、慢查询分析、用户角色审计与生态联动。
-- [ClickHouseToolbox](https://github.com/otoolkit/clickhouse): `clickhousetoolbox` v0.3.0（前缀 `CHTB_`，API `clickhouse_*`）— ClickHouse 运维工具箱：只读深度诊断（status/databases/tables/storage/processes/queries/slowqueries/merges/mutations/parts/replicas/sync/disks）、表存储压缩汇总、副本同步详情、慢查询筛选与用户角色审计。
+- [MongoDBToolbox](https://github.com/otoolkit/mongodb): `mongodbtoolbox` v0.4.0（前缀 `MGTB_`，API `mongodb_*`）— MongoDB 运维工具箱：只读深度诊断（status/databases/collections/indexes/storage/locks/params/slowops/replication/sync/shards/oplog/cache/slowqueries）、索引占用与访问统计、锁等待、服务器参数、同步状态、慢查询与用户审计。
+- [ClickHouseToolbox](https://github.com/otoolkit/clickhouse): `clickhousetoolbox` v0.4.0（前缀 `CHTB_`，API `clickhouse_*`）— ClickHouse 运维工具箱：只读深度诊断（status/databases/tables/storage/cluster/settings/quotas/processes/queries/slowqueries/merges/mutations/parts/replicas/sync/disks）、表存储压缩、集群拓扑、配置与配额审计、副本同步、慢查询与用户审计。
 
 ### 规划中
 
