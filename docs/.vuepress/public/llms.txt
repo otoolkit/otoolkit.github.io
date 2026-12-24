@@ -34,8 +34,8 @@ AI Agent 从本文件开始：站点导航、工具箱清单、输出契约与 A
 - [PrometheusToolbox](https://github.com/otoolkit/prometheus): `prometheustoolbox` v0.3.0（前缀 `PRTB_`，API `prometheus_*`）— Prometheus 运维工具箱：实例配置、HTTP API 只读诊断（targets/rules/alerts/tsdb/flags/config/labels）、Bearer 凭证安全请求与脱敏、promtool 配置/规则校验、TSDB 快照保护与告警规则审计。
 - [GrafanaToolbox](https://github.com/otoolkit/grafana): `grafanatoolbox` v0.3.0（前缀 `GFTB_`，API `grafana_*`）— Grafana 运维工具箱：实例配置、HTTP API 只读诊断（datasources/dashboards/rules/orgs/users/folders）、Bearer Token 安全请求、数据源健康检查、仪表盘导出与组织角色权限审计。
 - [etcdToolbox](https://github.com/otoolkit/etcd): `etcdtoolbox` v0.2.0（前缀 `ETTB_`，API `etcd_*`）— etcd 工具箱：连接 profile 与统一连接参数、端点健康/状态、告警与 leader/raft、成员 list/add/remove、DB 大小、快照 save/status/verify/restore、defrag/compact/alarm-disarm 维护操作；支持 `ai guide|commands|recipes`。
-- [MongoDBToolbox](https://github.com/otoolkit/mongodb): `mongodbtoolbox` v0.1.0（前缀 `MGTB_`，API `mongodb_*`）— MongoDB 运维工具箱（骨架版）：统一工程底座、实例配置、info/ping/health、mongosh/mongo 客户端发现与连通性探测、related 生态联动；后续迭代查询诊断与备份恢复。
-- [ClickHouseToolbox](https://github.com/otoolkit/clickhouse): `clickhousetoolbox` v0.1.0（前缀 `CHTB_`，API `clickhouse_*`）— ClickHouse 运维工具箱（骨架版）：统一工程底座、实例配置、info/ping/health、clickhouse-client 客户端发现与连通性探测、related 生态联动；后续迭代查询诊断与备份恢复。
+- [MongoDBToolbox](https://github.com/otoolkit/mongodb): `mongodbtoolbox` v0.2.0（前缀 `MGTB_`，API `mongodb_*`）— MongoDB 运维工具箱：实例配置与探测、只读深度诊断（status/databases/collections/slowops/replication/shards/oplog/cache）、用户角色审计（不读凭证字段）、OToolkit 生态联动。
+- [ClickHouseToolbox](https://github.com/otoolkit/clickhouse): `clickhousetoolbox` v0.2.0（前缀 `CHTB_`，API `clickhouse_*`）— ClickHouse 运维工具箱：实例配置与探测、只读深度诊断（status/databases/tables/processes/queries/merges/mutations/parts/replicas/disks）、用户角色审计、OToolkit 生态联动。
 
 ### 规划中
 
