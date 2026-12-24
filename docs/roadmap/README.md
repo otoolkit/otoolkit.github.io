@@ -14,5 +14,6 @@ title: 路线图
   <li class="done"><div class="when">已完成</div><div class="what"><strong>统一官网与文档</strong><span>VuePress 2 官网、离线使用指南、AI 使用指南、站点 llms.txt，以及各仓库 README / docs/llms.txt 互相链接。</span></div></li>
   <li class="done"><div class="when">已完成</div><div class="what"><strong>第三批骨架</strong><span>MongoDBToolbox、ClickHouseToolbox 0.1.0：公共层、实例配置、info/ping/health、客户端发现与 related 生态联动。</span></div></li>
   <li class="done"><div class="when">已完成</div><div class="what"><strong>MongoDB / ClickHouse 0.2.0 深度诊断与审计</strong><span>MongoDB 新增 status/databases/collections/slowops/replication/shards/oplog/cache/users；ClickHouse 新增 status/databases/tables/processes/queries/merges/mutations/parts/replicas/disks/users；均含脱敏与 --full 安全展示。</span></div></li>
-  <li><div class="when">进行中</div><div class="what"><strong>领域深度能力</strong><span>MySQL 0.2.0 只读诊断/备份恢复、Redis 0.3.0 只读查询/审计/采样/RDB 备份、PgSQL/Nginx/Prometheus/Grafana 0.3.0 领域诊断与审计、etcd 0.2.0 成员与维护操作、MongoDB/ClickHouse 0.2.0 只读诊断与审计已落地；配置回滚、离线发行包等继续推进。</span></div></li>
+  <li class="done"><div class="when">已完成</div><div class="what"><strong>MongoDB / ClickHouse 0.3.0 存储、同步与慢查询</strong><span>MongoDB 新增 storage/sync/slowqueries，collections 增加存储/索引占用；ClickHouse 新增 storage/sync/slowqueries；均保持只读与 --full 脱敏。</span></div></li>
+  <li><div class="when">进行中</div><div class="what"><strong>领域深度能力</strong><span>MySQL 0.2.0 只读诊断/备份恢复、Redis 0.3.0 只读查询/审计/采样/RDB 备份、PgSQL/Nginx/Prometheus/Grafana 0.3.0 领域诊断与审计、etcd 0.2.0 成员与维护操作、MongoDB/ClickHouse 0.2.0 诊断审计与 0.3.0 存储/同步/慢查询已落地；配置回滚、离线发行包等继续推进。</span></div></li>
 </ol>
