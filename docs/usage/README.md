@@ -119,6 +119,8 @@ mysqltoolbox health all --json
 | PrometheusToolbox | `prometheustoolbox` | 无参数运行 | `prometheustoolbox cheat list` |
 | GrafanaToolbox | `grafanatoolbox` | 无参数运行 | `grafanatoolbox cheat list` |
 | etcdToolbox | `etcdtoolbox` | 无参数运行 | `etcdtoolbox cheat list` |
+| MongoDBToolbox | `mongodbtoolbox` | 无参数运行 | `mongodbtoolbox cheat list` |
+| ClickHouseToolbox | `clickhousetoolbox` | 无参数运行 | `clickhousetoolbox cheat list` |
 
 ## 可选：需要 AI 时
 

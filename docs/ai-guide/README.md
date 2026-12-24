@@ -36,7 +36,7 @@ mysqltoolbox health all --json
 ```
 
 ::: tip 命令覆盖范围
-`llms` 与 `cheat` 所有工具箱都提供；`ai guide|commands|recipes` 目前由 LinuxToolbox 与领域/骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd）提供，K8s / VM / Img 使用 `llms` + `cheat`。
+`llms` 与 `cheat` 所有工具箱都提供；`ai guide|commands|recipes` 目前由 LinuxToolbox 与领域/骨架工具箱（MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd / MongoDB / ClickHouse）提供，K8s / VM / Img 使用 `llms` + `cheat`。
 :::
 
 ## 给 Agent 的接入提示
@@ -84,4 +84,4 @@ mysqltoolbox health all --json
 | K8sToolbox | `k8stoolbox llms` | [k8s/llms.txt](https://otoolkit.github.io/k8s/llms.txt) | `llms` + `cheat` |
 | vmToolbox | `vmtoolbox llms` | [vm/llms.txt](https://otoolkit.github.io/vm/llms.txt) | `llms` + `cheat` |
 | imgToolbox | `imgtoolbox llms` | [img/llms.txt](https://otoolkit.github.io/img/llms.txt) | `llms` + `cheat` |
-| MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd | `<cli> llms` | 仓库内 `docs/llms.txt` | `ai guide\|commands\|recipes` |
+| MySQL / Redis / PgSQL / Nginx / Prometheus / Grafana / etcd / MongoDB / ClickHouse | `<cli> llms` | 仓库内 `docs/llms.txt` | `ai guide\|commands\|recipes` |

@@ -19,6 +19,8 @@ title: 命名与接口约定
 | Prometheus | `otoolkit/prometheus` | `prometheustoolbox` | `PRTB_` | `prometheus_*` |
 | Grafana | `otoolkit/grafana` | `grafanatoolbox` | `GFTB_` | `grafana_*` |
 | etcd | `otoolkit/etcd` | `etcdtoolbox` | `ETTB_` | `etcd_*` |
+| MongoDB | `otoolkit/mongodb` | `mongodbtoolbox` | `MGTB_` | `mongodb_*` |
+| ClickHouse | `otoolkit/clickhouse` | `clickhousetoolbox` | `CHTB_` | `clickhouse_*` |
 
 ## 统一退出码
 
@@ -37,6 +39,6 @@ title: 命名与接口约定
 
 <div class="ot-chips-static">
   <code>version</code><code>doctor</code><code>llms</code><code>ai</code><code>cheat</code>
-  <code>instance</code><code>info</code><code>ping</code><code>health</code>
+  <code>instance</code><code>info</code><code>ping</code><code>health</code><code>related</code>
   <code>extend</code><code>embed</code><code>api</code>
 </div>

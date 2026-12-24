@@ -58,7 +58,7 @@
             >{{ l.label }}</a>
             <button type="button" class="ot-copy-btn" @click="copy(t.install)">复制安装命令</button>
           </template>
-          <span v-else class="ot-muted">第三批规划 · 尚未创建仓库</span>
+          <span v-else class="ot-muted">规划中 · 尚未创建仓库</span>
         </div>
       </article>
     </div>
