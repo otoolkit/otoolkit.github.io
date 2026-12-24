@@ -15,7 +15,7 @@
 
     <div class="ot-filters" role="group" aria-label="按领域筛选">
       <button
-        v-for="c in categories"
+        v-for="c in chips"
         :key="c.id"
         type="button"
         class="ot-chip"
@@ -77,6 +77,10 @@ const query = ref('')
 const toastText = ref('')
 const toastShow = ref(false)
 let toastTimer = null
+
+const chips = computed(() =>
+  categories.filter((c) => c.id !== 'planned' || toolboxes.some((t) => t.status === 'planned')),
+)
 
 const filtered = computed(() => {
   const q = query.value.trim().toLowerCase()
